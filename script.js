@@ -3,6 +3,18 @@ const chatBox = document.getElementById("chatBox");
 const messages = document.getElementById("messages");
 const userInput = document.getElementById("userInput");
 
+window.googleTranslateElementInit = function() {
+    new google.translate.TranslateElement({
+        pageLanguage: "en",
+        includedLanguages: "en,ta,ml,hi,ar,kn,ms,ur",
+        autoDisplay: false
+    }, "google_translate_element");
+    const languageSelect = document.querySelector("#google_translate_element select");
+    if (languageSelect) {
+        languageSelect.setAttribute("aria-label", "Website language");
+    }
+};
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
 const revealItems = document.querySelectorAll(".reveal");
