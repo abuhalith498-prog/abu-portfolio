@@ -58,6 +58,10 @@ a { color: inherit; }
 nav { display: flex; gap: 34px; }
 nav a, .header-cta { color: #abb1c1; font-size: 12px; font-weight: 600; text-decoration: none; transition: color .2s ease; }
 nav a:hover, .header-cta:hover { color: var(--cyan); }
+.language-picker { display: flex; flex-direction: column; gap: 3px; }
+.language-picker-label { color: #596278; font-size: 9px; font-weight: 700; }
+.goog-te-gadget { color: #596278 !important; font-family: var(--sans) !important; font-size: 0 !important; }
+.goog-te-gadget .goog-te-combo { max-width: 130px; margin: 0; padding: 5px 7px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface-solid); color: var(--text); font: 10px var(--sans); }
 .header-cta { padding: 11px 16px; border: 1px solid var(--line); border-radius: 6px; color: var(--text); }
 .header-cta span { margin-left: 8px; color: var(--cyan); }
 
@@ -143,7 +147,7 @@ nav a:hover, .header-cta:hover { color: var(--cyan); }
     .hero { width: 88%; min-height: 650px; }.hero h1 { font-size: clamp(48px, 7vw, 68px); }.hero-visual { height: 430px; }.orb-core { width: 180px; height: 180px; }.orbit-one { width: 300px; }.orbit-two { width: 315px; }.orbit-three { width: 255px; height: 300px; }.code-card { width: 230px; }.content-section, .contact-section, .site-footer { width: 86%; }.contact-card { gap: 35px; padding: 42px; }
 }
 @media (max-width: 680px) {
-    html { scroll-padding-top: 80px; }.site-header { height: 70px; padding: 0 6%; }.logo { font-size: 23px; }nav { gap: 13px; }nav a { font-size: 9px; }.header-cta { display: none; }
+    html { scroll-padding-top: 80px; }.site-header { height: 70px; padding: 0 4%; }.logo { font-size: 23px; }nav { gap: 13px; }nav a { font-size: 9px; }.header-cta { display: none; }.language-picker-label { display: none; }.goog-te-gadget .goog-te-combo { width: 88px; padding: 5px 3px; font-size: 9px; }
     .page-glow { display: none; }
     .hero { width: 88%; min-height: auto; grid-template-columns: 1fr; padding: 82px 0 80px; }.hero-content { padding-top: 10px; }.hero h1 { font-size: clamp(47px, 11vw, 65px); letter-spacing: -3.4px; }.hero-description { max-width: 420px; font-size: 13px; }.hero-footnote { margin-top: 39px; font-size: 7px; }.hero-visual { height: 360px; margin-top: 20px; overflow: clip; }.orb-core { width: 160px; height: 160px; }.orbit-one { width: 285px; height: 100px; }.orbit-two { width: 285px; height: 115px; }.orbit-three { width: 240px; height: 265px; }.chip-top { top: 14%; right: 0; }.chip-bottom { bottom: 16%; left: 0; }.code-card { right: 1%; bottom: 5%; width: 220px; }.visual-index { bottom: -12px; }.scroll-cue { bottom: 20px; }
     .content-section { width: 88%; padding: 85px 0; }.section-heading { margin-bottom: 37px; }.section-heading h2, .contact-copy h2 { font-size: 39px; letter-spacing: -2px; }.about-grid { grid-template-columns: 1fr; gap: 30px; }.about-copy .lead { font-size: 18px; }.about-stats { max-width: 420px; }.stat-card { min-height: 135px; }.stat-number { font-size: 36px; }
@@ -151,7 +155,7 @@ nav a:hover, .header-cta:hover { color: var(--cyan); }
     .project-grid { grid-template-columns: 1fr; gap: 15px; }.project-art { height: 205px; }.projects-section { padding-top: 60px; }.contact-section { width: 88%; padding: 45px 0 75px; }.contact-card { grid-template-columns: 1fr; gap: 27px; padding: 30px 23px; }.contact-copy h2 { font-size: 37px; }.contact-links strong { font-size: 10px; }.site-footer { width: 88%; min-height: 80px; }.site-footer p { display: none; }.site-footer > span { font-size: 7px; }
 }
 @media (max-width: 380px) {
-    nav { gap: 9px; }nav a { font-size: 8px; }.hero h1 { font-size: 44px; }.hero-actions { gap: 16px; }.button { padding: 0 12px; font-size: 10px; }.text-link { font-size: 10px; }.hero-visual { height: 320px; }.code-card { width: 200px; }.section-heading h2, .contact-copy h2 { font-size: 34px; }
+    nav { gap: 9px; }nav a { font-size: 8px; }.goog-te-gadget .goog-te-combo { width: 76px; font-size: 8px; }.hero h1 { font-size: 44px; }.hero-actions { gap: 16px; }.button { padding: 0 12px; font-size: 10px; }.text-link { font-size: 10px; }.hero-visual { height: 320px; }.code-card { width: 200px; }.section-heading h2, .contact-copy h2 { font-size: 34px; }
 }
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }.reveal { opacity: 1; transform: none; }
